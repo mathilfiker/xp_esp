@@ -1,0 +1,65 @@
+molecule_number,molecule_name,functional_group,occurrence_in_molecule,atom_indices,atom_symbols
+1,lig_ejm_54,Amide,1,11; 9; 10,N; C; O
+1,lig_ejm_54,Amide,2,20; 22; 23,N; C; O
+1,lig_ejm_54,Amide,3,24; 22; 23,N; C; O
+1,lig_ejm_54,Halogen,1,8,Cl
+1,lig_ejm_54,Halogen,2,35,Cl
+1,lig_ejm_54,Methyl,1,29,C
+2,lig_jmc_23,Amide,1,11; 9; 10,N; C; O
+2,lig_jmc_23,Amide,2,20; 22; 23,N; C; O
+2,lig_jmc_23,Halogen,1,8,Cl
+2,lig_jmc_23,Halogen,2,30,F
+2,lig_jmc_23,Halogen,3,34,Cl
+3,lig_ejm_47,Amide,1,11; 9; 10,N; C; O
+3,lig_ejm_47,Amide,2,20; 22; 23,N; C; O
+3,lig_ejm_47,Halogen,1,8,Cl
+3,lig_ejm_47,Halogen,2,37,Cl
+4,lig_jmc_27,Amide,1,11; 9; 10,N; C; O
+4,lig_jmc_27,Amide,2,20; 22; 23,N; C; O
+4,lig_jmc_27,Halogen,1,8,Cl
+4,lig_jmc_27,Halogen,2,30,Cl
+4,lig_jmc_27,Halogen,3,34,Cl
+5,lig_ejm_46,Amide,1,11; 9; 10,N; C; O
+5,lig_ejm_46,Amide,2,20; 22; 23,N; C; O
+5,lig_ejm_46,Halogen,1,8,Cl
+5,lig_ejm_46,Halogen,2,34,Cl
+6,lig_ejm_31,Amide,1,11; 9; 10,N; C; O
+6,lig_ejm_31,Amide,2,20; 22; 23,N; C; O
+6,lig_ejm_31,Halogen,1,8,Cl
+6,lig_ejm_31,Halogen,2,30,Cl
+6,lig_ejm_31,Methyl,1,24,C
+7,lig_ejm_42,Amide,1,11; 9; 10,N; C; O
+7,lig_ejm_42,Amide,2,20; 22; 23,N; C; O
+7,lig_ejm_42,Halogen,1,8,Cl
+7,lig_ejm_42,Halogen,2,33,Cl
+7,lig_ejm_42,Methyl,1,27,C
+8,lig_ejm_50,Amide,1,11; 9; 10,N; C; O
+8,lig_ejm_50,Amide,2,20; 22; 23,N; C; O
+8,lig_ejm_50,Alcohol,1,24; 27,C; O
+8,lig_ejm_50,Halogen,1,8,Cl
+8,lig_ejm_50,Halogen,2,31,Cl
+9,lig_ejm_45,Amide,1,11; 9; 10,N; C; O
+9,lig_ejm_45,Amide,2,20; 22; 23,N; C; O
+9,lig_ejm_45,Halogen,1,8,Cl
+9,lig_ejm_45,Halogen,2,37,Cl
+10,lig_jmc_28,Amide,1,11; 9; 10,N; C; O
+10,lig_jmc_28,Amide,2,20; 22; 23,N; C; O
+10,lig_jmc_28,Halogen,1,8,Cl
+10,lig_jmc_28,Halogen,2,37,Cl
+10,lig_jmc_28,Methyl,1,30,C
+11,lig_ejm_55,Ester,1,22; 23; 24; 25,C; O; O; C
+11,lig_ejm_55,Amide,1,11; 9; 10,N; C; O
+11,lig_ejm_55,Amide,2,20; 22; 23,N; C; O
+11,lig_ejm_55,Halogen,1,8,Cl
+11,lig_ejm_55,Halogen,2,31,Cl
+11,lig_ejm_55,Methyl,1,25,C
+12,lig_ejm_43,Amide,1,11; 9; 10,N; C; O
+12,lig_ejm_43,Amide,2,20; 22; 23,N; C; O
+12,lig_ejm_43,Halogen,1,8,Cl
+12,lig_ejm_43,Halogen,2,36,Cl
+12,lig_ejm_43,Methyl,1,26,C
+12,lig_ejm_43,Methyl,2,30,C
+13,lig_ejm_48,Amide,1,11; 9; 10,N; C; O
+13,lig_ejm_48,Amide,2,20; 22; 23,N; C; O
+13,lig_ejm_48,Halogen,1,8,Cl
+13,lig_ejm_48,Halogen,2,40,Cl

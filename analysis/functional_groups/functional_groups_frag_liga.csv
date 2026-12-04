@@ -1,0 +1,25 @@
+molecule_number,molecule_name,functional_group,occurrence_in_molecule,atom_indices,atom_symbols
+1,12,Alcohol,1,30; 33,C; O
+1,12,Secondary amine,1,25; 2; 27,N; C; C
+1,12,Halogen,1,12,F
+1,12,Halogen,2,14,F
+1,12,Halogen,3,15,F
+2,9,Halogen,1,21,F
+2,9,Halogen,2,22,F
+2,9,Methyl,1,16,C
+4,6,Ether,1,16; 0; 17,O; C; C
+4,6,Methyl,1,17,C
+5,11,Halogen,1,13,F
+5,11,Halogen,2,15,F
+5,11,Halogen,3,16,F
+6,10,Halogen,1,16,F
+6,10,Halogen,2,18,F
+6,10,Halogen,3,19,F
+8,3,Halogen,1,0,Cl
+9,7,Methyl,1,16,C
+10,13,Alcohol,1,29; 32,C; O
+10,13,Secondary amine,1,24; 2; 26,N; C; C
+10,13,Halogen,1,11,F
+10,13,Halogen,2,13,F
+10,13,Halogen,3,14,F
+11,4,Halogen,1,0,Cl

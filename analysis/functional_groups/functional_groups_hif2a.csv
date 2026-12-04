@@ -1,0 +1,281 @@
+molecule_number,molecule_name,functional_group,occurrence_in_molecule,atom_indices,atom_symbols
+1,lig_231,Alcohol,1,2; 1,C; O
+1,lig_231,Nitrile,1,16; 17,C; N
+1,lig_231,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+1,lig_231,Ether,1,7; 6; 8,O; C; C
+1,lig_231,Halogen,1,12,F
+1,lig_231,Halogen,2,37,F
+1,lig_231,Methyl,1,28,C
+2,lig_163,Alcohol,1,2; 1,C; O
+2,lig_163,Nitrile,1,16; 17,C; N
+2,lig_163,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+2,lig_163,Ether,1,7; 6; 8,O; C; C
+2,lig_163,Halogen,1,12,F
+2,lig_163,Halogen,2,36,F
+2,lig_163,Halogen,3,37,F
+2,lig_163,Methyl,1,28,C
+3,lig_289,Alcohol,1,2; 1,C; O
+3,lig_289,Nitrile,1,16; 17,C; N
+3,lig_289,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+3,lig_289,Ether,1,7; 6; 8,O; C; C
+3,lig_289,Halogen,1,12,F
+3,lig_289,Halogen,2,34,F
+3,lig_289,Halogen,3,37,F
+3,lig_289,Methyl,1,28,C
+4,lig_57,Alcohol,1,2; 1,C; O
+4,lig_57,Nitrile,1,16; 17,C; N
+4,lig_57,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+4,lig_57,Ether,1,7; 6; 8,O; C; C
+4,lig_57,Halogen,1,12,F
+4,lig_57,Halogen,2,29,F
+4,lig_57,Halogen,3,30,F
+4,lig_57,Halogen,4,31,F
+5,lig_15,Alcohol,1,2; 1,C; O
+5,lig_15,Nitrile,1,16; 17,C; N
+5,lig_15,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+5,lig_15,Ether,1,7; 6; 8,O; C; C
+5,lig_15,Halogen,1,12,F
+5,lig_15,Halogen,2,30,F
+5,lig_15,Halogen,3,31,F
+5,lig_15,Halogen,4,36,F
+5,lig_15,Halogen,5,37,F
+6,lig_227,Alcohol,1,2; 1,C; O
+6,lig_227,Nitrile,1,16; 17,C; N
+6,lig_227,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+6,lig_227,Ether,1,7; 6; 8,O; C; C
+6,lig_227,Halogen,1,12,F
+6,lig_227,Halogen,2,29,F
+6,lig_227,Halogen,3,30,F
+6,lig_227,Halogen,4,31,F
+6,lig_227,Halogen,5,37,F
+7,lig_234,Alcohol,1,2; 1,C; O
+7,lig_234,Nitrile,1,16; 17,C; N
+7,lig_234,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+7,lig_234,Ether,1,7; 6; 8,O; C; C
+7,lig_234,Halogen,1,12,Cl
+7,lig_234,Halogen,2,36,F
+7,lig_234,Halogen,3,37,F
+7,lig_234,Methyl,1,28,C
+8,lig_167,Alcohol,1,2; 1,C; O
+8,lig_167,Nitrile,1,16; 17,C; N
+8,lig_167,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+8,lig_167,Ether,1,7; 6; 8,O; C; C
+8,lig_167,Halogen,1,12,Cl
+8,lig_167,Halogen,2,31,F
+8,lig_167,Halogen,3,36,F
+8,lig_167,Halogen,4,37,F
+9,lig_254,Alcohol,1,2; 1,C; O
+9,lig_254,Nitrile,1,16; 17,C; N
+9,lig_254,Sulfonamide,1,25; 26; 27; 28,S; O; O; N
+9,lig_254,Ether,1,7; 6; 8,O; C; C
+9,lig_254,Halogen,1,12,F
+9,lig_254,Halogen,2,38,F
+9,lig_254,Halogen,3,39,F
+9,lig_254,Methyl,1,30,C
+10,lig_336,Alcohol,1,2; 1,C; O
+10,lig_336,Nitrile,1,16; 17,C; N
+10,lig_336,Sulfonamide,1,25; 26; 27; 28,S; O; O; N
+10,lig_336,Ether,1,7; 6; 8,O; C; C
+10,lig_336,Halogen,1,12,F
+10,lig_336,Halogen,2,33,F
+10,lig_336,Halogen,3,36,F
+11,lig_155,Alcohol,1,2; 1,C; O
+11,lig_155,Nitrile,1,16; 17,C; N
+11,lig_155,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+11,lig_155,Ether,1,7; 6; 8,O; C; C
+11,lig_155,Halogen,1,12,F
+11,lig_155,Halogen,2,30,F
+11,lig_155,Halogen,3,31,F
+12,lig_338,Alcohol,1,2; 1,C; O
+12,lig_338,Nitrile,1,16; 17,C; N
+12,lig_338,Sulfonamide,1,25; 26; 27; 28,S; O; O; N
+12,lig_338,Ether,1,7; 6; 8,O; C; C
+12,lig_338,Halogen,1,12,F
+12,lig_338,Halogen,2,33,F
+12,lig_338,Halogen,3,35,F
+12,lig_338,Halogen,4,36,F
+13,lig_252,Alcohol,1,2; 1,C; O
+13,lig_252,Nitrile,1,16; 17,C; N
+13,lig_252,Sulfonamide,1,25; 26; 27; 28,S; O; O; N
+13,lig_252,Ether,1,7; 6; 8,O; C; C
+13,lig_252,Halogen,1,12,F
+13,lig_252,Halogen,2,35,F
+13,lig_252,Halogen,3,36,F
+14,lig_290,Primary amine,1,31; 29,N; C
+14,lig_290,Nitrile,1,37; 38,C; N
+14,lig_290,Sulfone,1,13; 14; 15; 16; 17,C; S; O; O; C
+14,lig_290,Ether,1,7; 6; 8,O; C; C
+14,lig_290,Halogen,1,3,F
+14,lig_290,Halogen,2,18,F
+14,lig_290,Halogen,3,19,F
+14,lig_290,Halogen,4,20,F
+14,lig_290,Halogen,5,27,F
+14,lig_290,Halogen,6,28,F
+15,lig_67,Alcohol,1,2; 1,C; O
+15,lig_67,Nitrile,1,24; 25,C; N
+15,lig_67,Ether,1,7; 6; 8,O; C; C
+15,lig_67,Halogen,1,12,F
+15,lig_67,Halogen,2,16,F
+15,lig_67,Halogen,3,30,F
+15,lig_67,Halogen,4,31,F
+16,lig_165,Primary amine,1,31; 29,N; C
+16,lig_165,Nitrile,1,37; 38,C; N
+16,lig_165,Sulfone,1,13; 14; 15; 16; 17,C; S; O; O; C
+16,lig_165,Ether,1,7; 6; 8,O; C; C
+16,lig_165,Halogen,1,3,F
+16,lig_165,Halogen,2,27,F
+16,lig_165,Halogen,3,28,F
+16,lig_165,Methyl,1,17,C
+17,lig_256,Alcohol,1,2; 1,C; O
+17,lig_256,Sulfonamide,1,24; 25; 26; 27,S; O; O; N
+17,lig_256,Ether,1,7; 6; 8,O; C; C
+17,lig_256,Halogen,1,12,F
+17,lig_256,Halogen,2,16,F
+17,lig_256,Halogen,3,34,F
+17,lig_256,Halogen,4,35,F
+18,lig_215,Alcohol,1,2; 1,C; O
+18,lig_215,Nitrile,1,16; 17,C; N
+18,lig_215,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+18,lig_215,Ether,1,7; 6; 8,O; C; C
+18,lig_215,Halogen,1,12,F
+18,lig_215,Halogen,2,31,Cl
+18,lig_215,Halogen,3,36,F
+18,lig_215,Halogen,4,37,F
+19,lig_23,Alcohol,1,2; 1,C; O
+19,lig_23,Alcohol,2,34; 36,C; O
+19,lig_23,Sulfone,1,23; 24; 25; 26; 27,C; S; O; O; C
+19,lig_23,Ether,1,7; 6; 8,O; C; C
+19,lig_23,Halogen,1,12,F
+19,lig_23,Halogen,2,16,F
+19,lig_23,Halogen,3,29,F
+19,lig_23,Halogen,4,30,F
+20,lig_156,Alcohol,1,2; 1,C; O
+20,lig_156,Nitrile,1,16; 17,C; N
+20,lig_156,Sulfone,1,24; 25; 26; 27; 28,C; S; O; O; C
+20,lig_156,Ether,1,7; 6; 8,O; C; C
+20,lig_156,Halogen,1,30,F
+20,lig_156,Halogen,2,31,F
+21,lig_235,Alcohol,1,2; 1,C; O
+21,lig_235,Nitrile,1,15; 16,C; N
+21,lig_235,Sulfone,1,23; 24; 25; 26; 27,C; S; O; O; C
+21,lig_235,Ether,1,7; 6; 8,O; C; C
+21,lig_235,Halogen,1,28,F
+21,lig_235,Halogen,2,29,F
+21,lig_235,Halogen,3,30,F
+21,lig_235,Halogen,4,35,F
+21,lig_235,Halogen,5,36,F
+22,lig_1,Alcohol,1,2; 1,C; O
+22,lig_1,Sulfone,1,23; 24; 25; 26; 27,C; S; O; O; C
+22,lig_1,Ether,1,7; 6; 8,O; C; C
+22,lig_1,Halogen,1,12,F
+22,lig_1,Halogen,2,16,Cl
+22,lig_1,Halogen,3,29,F
+22,lig_1,Halogen,4,30,F
+23,lig_35,Alcohol,1,2; 1,C; O
+23,lig_35,Nitrile,1,7; 8,C; N
+23,lig_35,Sulfone,1,26; 27; 28; 29; 30,C; S; O; O; C
+23,lig_35,Ether,1,10; 9; 11,O; C; C
+23,lig_35,Halogen,1,15,F
+23,lig_35,Halogen,2,19,Cl
+23,lig_35,Halogen,3,32,F
+23,lig_35,Halogen,4,33,F
+24,lig_25,Alcohol,1,2; 1,C; O
+24,lig_25,Sulfone,1,22; 23; 24; 25; 26,C; S; O; O; C
+24,lig_25,Ether,1,7; 6; 8,O; C; C
+24,lig_25,Halogen,1,12,Cl
+24,lig_25,Halogen,2,28,F
+24,lig_25,Halogen,3,29,F
+24,lig_25,Halogen,4,34,F
+24,lig_25,Halogen,5,35,F
+25,lig_61,Alcohol,1,2; 1,C; O
+25,lig_61,Sulfone,1,23; 24; 25; 26; 27,C; S; O; O; C
+25,lig_61,Ether,1,7; 6; 8,O; C; C
+25,lig_61,Halogen,1,12,F
+25,lig_61,Halogen,2,16,Cl
+25,lig_61,Halogen,3,30,F
+26,lig_42,Alcohol,1,2; 1,C; O
+26,lig_42,Nitrile,1,18; 19,C; N
+26,lig_42,Sulfone,1,26; 27; 28; 29; 30,C; S; O; O; C
+26,lig_42,Ether,1,9; 8; 10,O; C; C
+26,lig_42,Halogen,1,7,Cl
+26,lig_42,Halogen,2,14,F
+26,lig_42,Halogen,3,32,F
+26,lig_42,Halogen,4,33,F
+27,lig_251,Alcohol,1,2; 1,C; O
+27,lig_251,Sulfonamide,1,24; 25; 26; 27,S; O; O; N
+27,lig_251,Ether,1,7; 6; 8,O; C; C
+27,lig_251,Halogen,1,12,F
+27,lig_251,Halogen,2,16,F
+27,lig_251,Halogen,3,37,F
+27,lig_251,Halogen,4,38,F
+27,lig_251,Methyl,1,29,C
+28,lig_54,Alcohol,1,2; 1,C; O
+28,lig_54,Sulfone,1,28; 29; 30; 31; 32,C; S; O; O; C
+28,lig_54,Ether,1,12; 11; 13,O; C; C
+28,lig_54,Halogen,1,9,F
+28,lig_54,Halogen,2,10,F
+28,lig_54,Halogen,3,17,F
+28,lig_54,Halogen,4,21,Cl
+28,lig_54,Methyl,1,32,C
+29,lig_41,Alcohol,1,2; 1,C; O
+29,lig_41,Sulfone,1,25; 26; 27; 28; 29,C; S; O; O; C
+29,lig_41,Ether,1,9; 8; 10,O; C; C
+29,lig_41,Halogen,1,7,Cl
+29,lig_41,Halogen,2,14,F
+29,lig_41,Halogen,3,18,Cl
+29,lig_41,Halogen,4,31,F
+29,lig_41,Halogen,5,32,F
+30,lig_43,Alcohol,1,2; 1,C; O
+30,lig_43,Nitrile,1,18; 19,C; N
+30,lig_43,Sulfone,1,26; 27; 28; 29; 30,C; S; O; O; C
+30,lig_43,Ether,1,9; 8; 10,O; C; C
+30,lig_43,Halogen,1,7,Cl
+30,lig_43,Halogen,2,32,F
+30,lig_43,Halogen,3,33,F
+31,lig_84,Ester,1,23; 24; 25; 26,C; O; O; C
+31,lig_84,Sulfone,1,13; 14; 15; 16; 17,C; S; O; O; C
+31,lig_84,Ether,1,7; 6; 8,O; C; C
+31,lig_84,Halogen,1,3,F
+31,lig_84,Halogen,2,19,F
+31,lig_84,Halogen,3,20,F
+31,lig_84,Halogen,4,32,Cl
+32,lig_31,Nitrile,1,5; 6,C; N
+32,lig_31,Nitrile,2,30; 31,C; N
+32,lig_31,Sulfone,1,16; 17; 18; 19; 20,C; S; O; O; C
+32,lig_31,Ether,1,10; 9; 11,O; C; C
+32,lig_31,Halogen,1,22,F
+32,lig_31,Halogen,2,23,F
+32,lig_31,Methyl,1,25,C
+33,lig_30,Nitrile,1,24; 25,C; N
+33,lig_30,Nitrile,2,29; 30,C; N
+33,lig_30,Sulfone,1,13; 14; 15; 16; 17,C; S; O; O; C
+33,lig_30,Ether,1,7; 6; 8,O; C; C
+33,lig_30,Halogen,1,3,F
+33,lig_30,Halogen,2,19,F
+33,lig_30,Halogen,3,20,F
+33,lig_30,Halogen,4,22,Cl
+34,lig_124,Sulfone,1,13; 14; 15; 16; 17,C; S; O; O; C
+34,lig_124,Ether,1,7; 6; 8,O; C; C
+34,lig_124,Halogen,1,3,F
+34,lig_124,Halogen,2,18,F
+34,lig_124,Halogen,3,19,F
+34,lig_124,Halogen,4,20,F
+34,lig_124,Halogen,5,26,F
+34,lig_124,Halogen,6,27,F
+34,lig_124,Halogen,7,31,Cl
+35,lig_50,Nitrile,1,27; 28,C; N
+35,lig_50,Sulfone,1,13; 14; 15; 16; 17,C; S; O; O; C
+35,lig_50,Ether,1,7; 6; 8,O; C; C
+35,lig_50,Halogen,1,3,F
+35,lig_50,Halogen,2,32,Cl
+35,lig_50,Methyl,1,17,C
+35,lig_50,Methyl,2,22,C
+36,lig_224,Alcohol,1,2; 1,C; O
+36,lig_224,Sulfone,1,23; 24; 25; 26; 27,C; S; O; O; C
+36,lig_224,Ether,1,7; 6; 8,O; C; C
+36,lig_224,Halogen,1,28,F
+36,lig_224,Halogen,2,29,F
+36,lig_224,Halogen,3,30,F
+36,lig_224,Halogen,4,35,F
+36,lig_224,Halogen,5,36,F
+36,lig_224,Methyl,1,12,C

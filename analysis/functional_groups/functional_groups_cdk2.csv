@@ -1,0 +1,29 @@
+molecule_number,molecule_name,functional_group,occurrence_in_molecule,atom_indices,atom_symbols
+1,lig_20,Alcohol,1,2; 1,C; O
+1,lig_20,Secondary amine,1,13; 12; 15,N; C; C
+1,lig_20,Ether,1,18; 17; 19,O; C; C
+2,lig_1oi9,Phenol,1,2; 1,C; O
+2,lig_1oi9,Secondary amine,1,8; 7; 10,N; C; C
+2,lig_1oi9,Ether,1,13; 12; 14,O; C; C
+3,lig_26,Secondary amine,1,28; 27; 30,N; C; C
+3,lig_26,Ether,1,5; 4; 6,O; C; C
+3,lig_26,Ether,2,36; 35; 37,O; C; C
+3,lig_26,Methyl,1,37,C
+4,lig_1oiu,Secondary amine,1,28; 27; 30,N; C; C
+4,lig_1oiu,Sulfonamide,1,34; 35; 36; 37,S; O; O; N
+4,lig_1oiu,Ether,1,5; 4; 6,O; C; C
+5,lig_1h1q,Secondary amine,1,28; 27; 30,N; C; C
+5,lig_1h1q,Ether,1,5; 4; 6,O; C; C
+6,lig_21,Secondary amine,1,28; 27; 30,N; C; C
+6,lig_21,Ether,1,5; 4; 6,O; C; C
+6,lig_21,Ether,2,38; 37; 39,O; C; C
+6,lig_21,Methyl,1,39,C
+7,lig_22,Secondary amine,1,28; 27; 30,N; C; C
+7,lig_22,Ether,1,5; 4; 6,O; C; C
+7,lig_22,Methyl,1,39,C
+8,lig_1h1r,Secondary amine,1,10; 3; 12,N; C; C
+8,lig_1h1r,Ether,1,18; 16; 19,O; C; C
+8,lig_1h1r,Halogen,1,8,Cl
+9,lig_1oiy,Amide,1,38; 36; 37,N; C; O
+9,lig_1oiy,Secondary amine,1,28; 27; 30,N; C; C
+9,lig_1oiy,Ether,1,5; 4; 6,O; C; C

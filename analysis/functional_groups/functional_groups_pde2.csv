@@ -1,0 +1,112 @@
+molecule_number,molecule_name,functional_group,occurrence_in_molecule,atom_indices,atom_symbols
+1,lig_49175789,Tertiary amine,1,26; 25; 31; 27,N; C; C; C
+1,lig_49175789,Ether,1,4; 3; 5,O; C; C
+1,lig_49175789,Ether,2,29; 28; 30,O; C; C
+1,lig_49175789,Halogen,1,32,Cl
+1,lig_49175789,Methyl,1,0,C
+1,lig_49175789,Methyl,2,24,C
+2,lig_49220392,Tertiary amine,1,24; 23; 29; 25,N; C; C; C
+2,lig_49220392,Ether,1,2; 1; 3,O; C; C
+2,lig_49220392,Ether,2,27; 26; 28,O; C; C
+2,lig_49220392,Halogen,1,30,Cl
+2,lig_49220392,Methyl,1,0,C
+2,lig_49220392,Methyl,2,22,C
+3,lig_49220548,Tertiary amine,1,25; 24; 30; 26,N; C; C; C
+3,lig_49220548,Ether,1,3; 2; 4,O; C; C
+3,lig_49220548,Ether,2,28; 27; 29,O; C; C
+3,lig_49220548,Halogen,1,31,Cl
+3,lig_49220548,Methyl,1,0,C
+3,lig_49220548,Methyl,2,23,C
+4,lig_48168913,Tertiary amine,1,22; 21; 27; 23,N; C; C; C
+4,lig_48168913,Ether,1,25; 24; 26,O; C; C
+4,lig_48168913,Methyl,1,0,C
+4,lig_48168913,Methyl,2,20,C
+5,lig_50181001,Tertiary amine,1,27; 26; 32; 28,N; C; C; C
+5,lig_50181001,Ether,1,4; 3; 5,O; C; C
+5,lig_50181001,Ether,2,30; 29; 31,O; C; C
+5,lig_50181001,Halogen,1,11,Cl
+5,lig_50181001,Methyl,1,0,C
+5,lig_50181001,Methyl,2,25,C
+6,lig_43249674,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+6,lig_43249674,Ether,1,18; 17; 19,O; C; C
+6,lig_43249674,Halogen,1,27,Cl
+6,lig_43249674,Methyl,1,0,C
+7,lig_48022468,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+7,lig_48022468,Ether,1,18; 17; 19,O; C; C
+7,lig_48022468,Halogen,1,27,Cl
+7,lig_48022468,Halogen,2,28,F
+7,lig_48022468,Methyl,1,0,C
+8,lig_49582390,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+8,lig_49582390,Ether,1,18; 17; 19,O; C; C
+8,lig_49582390,Ether,2,27; 23; 28,O; C; C
+8,lig_49582390,Methyl,1,0,C
+9,lig_49137530,Tertiary amine,1,26; 25; 31; 27,N; C; C; C
+9,lig_49137530,Ether,1,4; 3; 5,O; C; C
+9,lig_49137530,Ether,2,29; 28; 30,O; C; C
+9,lig_49137530,Methyl,1,0,C
+9,lig_49137530,Methyl,2,24,C
+10,lig_49582468,Tertiary amine,1,25; 24; 30; 26,N; C; C; C
+10,lig_49582468,Ether,1,2; 1; 3,O; C; C
+10,lig_49582468,Ether,2,28; 27; 29,O; C; C
+10,lig_49582468,Methyl,1,0,C
+10,lig_49582468,Methyl,2,23,C
+11,lig_49396360,Tertiary amine,1,25; 24; 30; 26,N; C; C; C
+11,lig_49396360,Ether,1,3; 2; 4,O; C; C
+11,lig_49396360,Ether,2,28; 27; 29,O; C; C
+11,lig_49396360,Methyl,1,0,C
+11,lig_49396360,Methyl,2,23,C
+12,lig_49585367,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+12,lig_49585367,Ether,1,18; 17; 19,O; C; C
+12,lig_49585367,Ether,2,27; 23; 28,O; C; C
+12,lig_49585367,Ether,3,30; 29; 31,O; C; C
+12,lig_49585367,Methyl,1,0,C
+12,lig_49585367,Methyl,2,31,C
+13,lig_49175828,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+13,lig_49175828,Ether,1,18; 17; 19,O; C; C
+13,lig_49175828,Ether,2,28; 23; 29,O; C; C
+13,lig_49175828,Halogen,1,27,Cl
+13,lig_49175828,Methyl,1,0,C
+13,lig_49175828,Methyl,2,30,C
+13,lig_49175828,Methyl,3,31,C
+14,lig_49932714,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+14,lig_49932714,Ether,1,18; 17; 19,O; C; C
+14,lig_49932714,Ether,2,27; 23; 28,O; C; C
+14,lig_49932714,Halogen,1,31,F
+14,lig_49932714,Methyl,1,0,C
+15,lig_49580115,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+15,lig_49580115,Ether,1,18; 17; 19,O; C; C
+15,lig_49580115,Ether,2,27; 23; 28,O; C; C
+15,lig_49580115,Halogen,1,30,F
+15,lig_49580115,Methyl,1,0,C
+16,lig_48271249,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+16,lig_48271249,Ether,1,18; 17; 19,O; C; C
+16,lig_48271249,Ether,2,27; 23; 28,O; C; C
+16,lig_48271249,Methyl,1,0,C
+16,lig_48271249,Methyl,2,28,C
+17,lig_48009208,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+17,lig_48009208,Ether,1,18; 17; 19,O; C; C
+17,lig_48009208,Halogen,1,27,Cl
+17,lig_48009208,Halogen,2,28,F
+17,lig_48009208,Methyl,1,0,C
+18,lig_49072088,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+18,lig_49072088,Ether,1,18; 17; 19,O; C; C
+18,lig_49072088,Ether,2,27; 23; 28,O; C; C
+18,lig_49072088,Methyl,1,0,C
+18,lig_49072088,Methyl,2,29,C
+18,lig_49072088,Methyl,3,30,C
+19,lig_49137374,Tertiary amine,1,15; 14; 20; 16,N; C; C; C
+19,lig_49137374,Ether,1,18; 17; 19,O; C; C
+19,lig_49137374,Ether,2,28; 23; 29,O; C; C
+19,lig_49137374,Halogen,1,27,Cl
+19,lig_49137374,Methyl,1,0,C
+19,lig_49137374,Methyl,2,29,C
+20,lig_49932129,Tertiary amine,1,28; 14; 15; 21,N; C; C; C
+20,lig_49932129,Ether,1,29; 16; 17,O; C; C
+20,lig_49932129,Ether,2,30; 19; 22,O; C; C
+20,lig_49932129,Methyl,1,18,C
+20,lig_49932129,Methyl,2,19,C
+21,lig_50107616,Tertiary amine,1,29; 14; 15; 21,N; C; C; C
+21,lig_50107616,Ether,1,30; 16; 17,O; C; C
+21,lig_50107616,Ether,2,31; 19; 23,O; C; C
+21,lig_50107616,Methyl,1,18,C
+21,lig_50107616,Methyl,2,19,C
