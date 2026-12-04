@@ -1,7 +1,7 @@
 """
 assignment.py
 
-Wokflow:
+Workflow:
     1. Reads protein .pdb and ligands .sdf files.
     2. Computes descriptors (QUEDSol + pocket ionicity) per each ligand-protein couple.
     3. Applies the SVM classifier to the new data.
