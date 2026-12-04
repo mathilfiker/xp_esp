@@ -1,0 +1,3 @@
+- elec.py: script to compute electrostatic interactions between a protein and a congeneric series of ligands. The script uses as example HIF2A.
+- elec_plot.py: produces the plot in Fig.1 of the publication using pocket.csv.
+- pocekt.csv: electrostatic interaction for all systems and all charge methods
