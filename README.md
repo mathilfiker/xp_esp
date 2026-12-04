@@ -4,7 +4,7 @@ Repository containing the charge assignment model presented in the publication:
 
 > *"Environment-Aware Partial Charges for Relative Binding Free Energy Calculations"* ()
 
-XP-ESP allows the user to rapidly assign atomic partial charges for relative binding free energy calculations. The model comes with an empirical criterion to establish "a priori" whether the system at hand will benefit of XP-ESP charges or if AM1-BCC charges are likely to perform better.
+XP-ESP allows the user to rapidly assign atomic partial charges for relative binding free energy calculations. The model comes with an empirical criterion to establish *a priori* whether the system at hand will benefit of XP-ESP charges or if AM1-BCC charges are likely to perform better.
 
 ---
 
