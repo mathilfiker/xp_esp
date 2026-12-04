@@ -1,3 +1,20 @@
+"""
+assignment.py
+
+Wokflow:
+    1. Reads protein .pdb and ligands .sdf files.
+    2. Computes descriptors (QUEDSol + pocket ionicity) per each ligand-protein couple.
+    3. Applies the SVM classifier to the new data.
+    4. Recommends which charge set to use according to the mean distance from the hyperplane.
+
+Usage:
+    python3 assignment.py --protein protein.pdb --ligands ligands.sdf
+
+Example: For a quick test, run
+    python3 assignment.py --protein analysis/example_rbfe/hif2a.pdb --ligands analysis/example_rbfe/ligands_hif2a.sdf
+
+If available, running on GPU is recommended
+"""
 import MDAnalysis as mda
 import numpy as np
 import pandas as pd
