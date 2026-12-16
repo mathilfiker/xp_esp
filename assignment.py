@@ -165,4 +165,4 @@ if mean_dist < -0.05:
 if mean_dist > +0.05:
     print('Mean distance is non-negative, AM1-BCC is recommended')
 if (mean_dist > -0.05) & (mean_dist < 0.05):
-    print('Mean distance is on the boundary, the two methods are expected to behae similarly')
+    print('Mean distance is on the boundary, the two methods are expected to behave similarly')
