@@ -23,6 +23,27 @@ XP-ESP allows the user to rapidly assign atomic partial charges for relative bin
 
 ---
 
+
+
+## Usage
+
+Run the script to find the most appropriate charging method using the following command (GPU is recommended):
+
+```bash
+python3 assignment.py --protein protein.pdb --ligands ligands.sdf
+```
+
+### Example
+
+For a quick test, run the following command:
+
+```bash
+python3 assignment.py --protein analysis/example_rbfe/hif2a.pdb --ligands analysis/example_rbfe/ligands_hif2a.sdf
+```
+
+### Attention
+
+---
 ## Citation
 
 If you use XP-ESP in your research, please cite the original publication:
