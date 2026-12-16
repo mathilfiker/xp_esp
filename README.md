@@ -41,8 +41,6 @@ For a quick test, run the following command:
 python3 assignment.py --protein analysis/example_rbfe/hif2a.pdb --ligands analysis/example_rbfe/ligands_hif2a.sdf
 ```
 
-### Attention
-
 ---
 ## Citation
 
