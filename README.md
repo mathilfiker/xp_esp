@@ -19,7 +19,7 @@ XP-ESP allows the user to rapidly assign atomic partial charges for relative bin
 ## Requirements
 
 - **environment.yml** — To easily set up the requirements necessary.
-- **MACE-OFF23(L)** — Required to run XP-ESP. It can be downloaded from https://github.com/ACEsuit/mace-off.
+- **MACE-OFF23(L)** — Required to run XP-ESP. It can be downloaded from https://github.com/ACEsuit/mace-off with a non-commercial license.
 
 ---
 
